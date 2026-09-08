@@ -1,0 +1,26 @@
+CIRCULATION SLIPS   /   R16
+Read the four checks on a slip from top to bottom.
+
+[B2]  M-14
+Wrap each print in tissue.
+Inspect the fold.
+Note the date.
+Give a copy to the desk.
+
+[C9]  M-53
+Stamp the corner once.
+Tag damaged covers.
+Ask for a witness.
+Return the stamp.
+
+[F4]  M-08
+Seal the envelope.
+Add the time.
+File by date.
+Enter the name.
+
+[K6]  M-41
+Move the lamp.
+Inspect the top drawer.
+Note any changes.
+Turn the card over.
