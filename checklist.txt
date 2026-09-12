@@ -1,4 +1,4 @@
-CIRCULATION SLIPS   /   R17 draft
+CIRCULATION SLIPS   /   R17   /   APPROVED
 Read the four checks on a slip from top to bottom.
 
 [B2]  M-14
@@ -14,10 +14,10 @@ Ask for a witness.
 Return the stamp.
 
 [F4]  M-27
-Seal the envelope.
-Add the time.
-File by date.
-Enter the name.
+Review the carbon copy.
+Observe where the seal lands.
+Order the sheets by time.
+Keep one copy for the clerk.
 
 [K6]  M-41
 Move the lamp.
