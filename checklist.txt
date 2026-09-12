@@ -1,4 +1,4 @@
-CIRCULATION SLIPS   /   R16
+CIRCULATION SLIPS   /   R17 draft
 Read the four checks on a slip from top to bottom.
 
 [B2]  M-14
@@ -13,7 +13,7 @@ Tag damaged covers.
 Ask for a witness.
 Return the stamp.
 
-[F4]  M-08
+[F4]  M-27
 Seal the envelope.
 Add the time.
 File by date.
